@@ -29,7 +29,8 @@ p{margin:8px 0;max-width:42em}a{color:inherit;text-underline-offset:5px}
 .r span{left:11px;top:-10px}.l span{right:11px;top:-10px}.u span{bottom:9px;left:0;transform:translateX(-50%)}.d span{top:9px;left:0;transform:translateX(-50%)}
 .pt[aria-pressed=true]::before{left:-11px;top:-11px;width:22px;height:22px;box-shadow:0 0 0 3px var(--land)}
 .r[aria-pressed=true] span{left:18px}.l[aria-pressed=true] span{right:18px}.u[aria-pressed=true] span{bottom:15px}.d[aria-pressed=true] span{top:15px}
-h1 span{display:inline-block}
+h1 span,h2 span{display:inline-block}
+.hint{display:none;font-size:15px}@media(max-width:891px){.hint{display:block}}
 .note{min-height:9em}.note b{font-size:20px;display:block;line-height:1.4}.note p{margin:4px 0}
 .mv{display:flex;gap:8px;margin-top:8px}
 button.b{font-family:inherit;font-size:16px;font-weight:500;min-height:44px;padding:0 16px;border:1.5px solid var(--ink);background:none;color:var(--ink);border-radius:4px;cursor:pointer}
@@ -48,32 +49,32 @@ button.b{font-family:inherit;font-size:16px;font-weight:500;min-height:44px;padd
 .three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin-top:26px}.three p{margin:4px 0 16px}.three h3{border-top:3px solid var(--ink);padding-top:12px;margin-bottom:10px}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-top:22px}.two p{margin:4px 0}
 .foot{font-size:15px}
-@media(max-width:700px){.three,.two,.pair{grid-template-columns:1fr}.pair>div{padding-inline:16px!important}.sub,.note{min-height:0}.life>div{grid-template-columns:1fr 1fr;gap:6px 18px}.life b.m{grid-column:1/-1;order:-1;text-align:left}.life .x{text-align:left}}
+@media(max-width:700px){.three,.two,.pair{grid-template-columns:1fr}.pair>div{padding-inline:16px!important}.sub,.note{min-height:0}.life>div{grid-template-columns:1fr 1fr;gap:6px 18px;align-items:start}.life b.m{grid-column:1/-1;order:-1;text-align:left}.life .x{text-align:left}}
 </style></head><body>
 <header class="band top"><h1><span>銀行家與將軍：</span><span>梅蒂奇與德川家康</span></h1>
 <p>梅蒂奇用一百七十年，從銀行家變成君主；德川家康用一生，從人質變成天下之主。兩者都先取得實權，再取得名分。</p>
-<nav aria-label="章節"><a href="#life">兩位奠基者</a><a href="#italy">權力布局</a><a href="#tree">梅蒂奇家譜</a><a href="#net">家康關係圖</a><a href="#impact">影響</a><a href="https://claude.ai/artifact/UgN4A6ER9BraoHsqtBBWdj">回到東西平行史</a></nav></header>
+<nav aria-label="章節"><a href="#life">兩位奠基者</a><a href="#italy">權力布局</a><a href="#tree">梅蒂奇家譜</a><a href="#net">家康關係圖</a><a href="#impact">影響</a><a href="index.html">回到東西平行史</a></nav></header>
 <main>
 <section class="pair"><div class="eu"><h2>梅蒂奇向外開分行</h2><p class="sub">權力沿著錢流動：從佛羅倫斯連向教廷、商港與王室。</p><div id="bank"></div></div>
 <div class="jp"><h2>家康一路向東</h2><p class="sub">權力沿著領地移動：從三河小城，到關東平原的江戶。</p><div id="ieyasu"></div></div></section>
 
-<section class="band" id="life"><h2>真正與家康對應的，是科西莫一世</h2>
+<section class="band" id="life"><h2><span>真正與家康對應的，</span><span>是科西莫一世</span></h2>
 <p>十五世紀的老科西莫與羅倫佐是幕後操盤者。十六世紀的科西莫一世（1519–1574）則和家康（1543–1616）一樣，平定對手、取得頭銜，並建立世襲政權。</p>
 <div class="life" id="lf"></div>
 <p style="margin-top:22px"><b>兩個世界真的見過面。</b>1585年，日本天正遣歐少年使節到訪托斯卡納，受到科西莫一世之子、大公法蘭切斯科一世接待。當時家康42歲，仍在與秀吉周旋。</p></section>
 
-<section class="pair" id="italy"><div class="eu"><h2>義大利：五強互相制衡</h2><p class="sub">1454年洛迪和約前後。佛羅倫斯夾在中間，只能靠外交維持平衡。</p><div id="ital"></div></div>
-<div class="jp"><h2>日本：把對手放到遠方</h2><p class="sub">江戶初期的大名布局。實心是德川一門與譜代，空心是外樣大名。</p><div id="daimyo"></div></div></section>
+<section class="pair" id="italy"><div class="eu"><h2><span>義大利：</span><span>五強互相制衡</span></h2><p class="sub">1454年洛迪和約前後。佛羅倫斯夾在中間，只能靠外交維持平衡。</p><div id="ital"></div></div>
+<div class="jp"><h2><span>日本：</span><span>把對手放到遠方</span></h2><p class="sub">江戶初期的大名布局。實心是德川一門與譜代，空心是外樣大名。</p><div id="daimyo"></div></div></section>
 
-<section class="band eu" id="tree" style="--fld:var(--eu);border-top:1px solid var(--line)"><h2>梅蒂奇家譜：兩支血脈，一場合流</h2>
+<section class="band eu" id="tree" style="--fld:var(--eu);border-top:1px solid var(--line)"><h2><span>梅蒂奇家譜：</span><span>兩支血脈，</span><span>一場合流</span></h2>
 <p>長房出了羅倫佐與兩位教宗；1537年長房統治者遇刺後，由弟系的科西莫一世接手。點人物看他做了什麼。</p>
-<div class="g" id="gm" tabindex="0" aria-label="梅蒂奇家譜，可左右捲動"></div><div class="gn" id="gmn" aria-live="polite"></div></section>
+<p class="hint">← 左右滑動看全圖 →</p><div class="g" id="gm" tabindex="0" aria-label="梅蒂奇家譜，可左右捲動"></div><div class="gn" id="gmn" aria-live="polite"></div></section>
 
-<section class="band jp" id="net" style="--fld:var(--jp)"><h2>家康關係圖：在強者之間活下來</h2>
+<section class="band jp" id="net" style="--fld:var(--jp)"><h2><span>家康關係圖：</span><span>在強者之間</span><span>活下來</span></h2>
 <p>他先後面對今川、織田、豐臣三個更強的勢力。虛線是主從或同盟，點線是敵對，雙線是婚姻，實線是親子。</p>
-<div class="g" id="gt" tabindex="0" aria-label="德川家康人物關係圖，可左右捲動"></div><div class="gn" id="gtn" aria-live="polite"></div></section>
+<p class="hint">← 左右滑動看全圖 →</p><div class="g" id="gt" tabindex="0" aria-label="德川家康人物關係圖，可左右捲動"></div><div class="gn" id="gtn" aria-live="polite"></div></section>
 
-<section class="band" id="impact"><h2>他們把地區變成了什麼樣子</h2><div class="three" id="im"></div></section>
+<section class="band" id="impact"><h2><span>他們把地區</span><span>變成了什麼樣子</span></h2><div class="three" id="im"></div></section>
 <section class="band cn"><h2>血脈斷了，政權怎麼辦？</h2><div class="two"><div><h3>梅蒂奇：1737年終結</h3><p>末代大公吉安·加斯托內無嗣，列強早已議定由洛林家族接手。他的姊姊安娜·瑪麗亞·路易莎立約，要求收藏不得離開佛羅倫斯，這是烏菲茲收藏得以留存的關鍵。</p></div><div><h3>德川：1716年換一支繼續</h3><p>七代將軍家繼夭折，將軍本家絕嗣。家康諸子開創、後來定型為「御三家」的分家發揮作用，由紀州家的吉宗繼任。幕府因此又延續一百五十多年，直到1867年大政奉還。</p></div></div></section>
 <section class="band foot"><p>年齡以西曆足歲計算；家康生日換算為儒略曆1543年1月31日（格里曆2月10日）。海岸線為現代輪廓，資料來自 Natural Earth，填海與河道變化未還原。地圖連線表示關係與先後，不是實際路線。分行年代依常見的銀行史整理，部分年份各書略有出入。大名布局取代表性據點，並非全部藩國；熊本自1632年起由細川家治理。</p></section>
 </main>
@@ -154,5 +155,7 @@ const go=i=>{const n=g.n.find(n=>n[0]===i);$(k+'n').innerHTML=`<b>${n[1]}</b>　
 const h=ev=>{const n=ev.target.closest('.n');if(n){go(n.dataset.n);return true}};
 $(k).addEventListener('click',h);$(k).addEventListener('keydown',ev=>{if((ev.key==='Enter'||ev.key===' ')&&h(ev))ev.preventDefault()});go(g.s)};
 gr('gm');gr('gt');
+// 窄螢幕：先捲到主角所在位置（x 以 1000 為全寬）
+[['gm',380],['gt',510]].forEach(([k,x])=>{const e=$(k);e.scrollLeft=x/1000*e.scrollWidth-e.clientWidth/2});
 $('im').innerHTML=[['地理','佛羅倫斯由一座內陸城市擴大為托斯卡納國家。比薩與利佛諾提供出海口，利佛諾更成為國際自由港。','政治重心由京都、大坂一帶移向關東。江戶從地方城鎮發展為十八世紀約百萬人口的都市，也就是今天的東京。'],['政治','共和制度逐漸空洞化，最後變成君主國。家族也透過教宗與法國王后影響宗教改革和歐洲王權。','將軍與各藩共治，換來約兩百五十年大致和平。代價是身分限制，以及對旅行、宗教和貿易的管制。'],['經濟','匯票與跨國分行協助歐洲商業整合，但借錢給君王也拖垮銀行。大公國後來轉向港口、農業與宮廷產業。','統一金銀貨幣、整備五街道。參勤交代帶動驛站與城市消費，大坂成為米糧與信用中心。']].map(r=>`<div><h3>${r[0]}</h3><b class="tE">梅蒂奇</b><p>${r[1]}</p><b class="tJ">德川</b><p>${r[2]}</p></div>`).join('');
 }</script></body></html>

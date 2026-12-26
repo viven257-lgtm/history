@@ -12,6 +12,7 @@ html{scroll-padding-top:16px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;overflow-x:clip}
 .band{padding:clamp(32px,5vw,64px) max(16px,calc((100vw - 1240px)/2),4vw)}
 h1,h2{font-family:"Noto Serif TC","Songti TC",serif;font-weight:900;line-height:1.15;margin:0;text-wrap:balance}
+h1 span,h2 span{display:inline-block}
 h1{font-size:clamp(32px,5vw,50px)}h2{font-size:clamp(27px,3.6vw,38px)}
 h3{font-size:20px;line-height:1.35;margin:0}p{margin:8px 0;max-width:42em}
 .top{padding-bottom:20px}
@@ -77,9 +78,9 @@ details{border-top:1px solid var(--line)}summary{cursor:pointer;padding:14px 0;f
 @media(max-width:620px){.three,.steps{grid-template-columns:1fr}.now{grid-template-columns:1fr}.stack,.stack tbody{display:block}.stack thead{display:none}.stack tr{display:block;padding:14px 0;border-bottom:1px solid var(--line)}.stack td{display:block;width:auto!important;border:0;padding:4px 0}.stack td:first-child{font-size:18px}.stack td[data-l]::before{content:attr(data-l);display:block;font-size:14px;font-weight:700;color:var(--soft)}}
 @media(max-width:420px){.four,.chain ol{grid-template-columns:1fr}}
 </style></head><body>
-<header class="band top"><h1>同一年，佛羅倫斯、北京、京都在做什麼？</h1>
+<header class="band top"><h1><span>同一年，</span><span>佛羅倫斯、</span><span>北京、</span><span>京都</span><span>在做什麼？</span></h1>
 <p>拖動年份，橫著讀七百年：歐美、中國、日本與台灣如何各走各的路，又如何被白銀、槍砲和貿易綁在一起。</p>
-<nav aria-label="章節"><a href="#medici">梅蒂奇</a><a href="#versus">家族與將軍</a><a href="#voc">荷蘭人來台</a><a href="#eras">七個時代</a><a href="#links">四條連線</a><a href="#quiz">自我測驗</a><a href="https://claude.ai/artifact/YGF4uf6eSXzJZbQcpmRJoJ">專題：梅蒂奇與德川家康</a></nav></header>
+<nav aria-label="章節"><a href="#medici">梅蒂奇</a><a href="#versus">家族與將軍</a><a href="#voc">荷蘭人來台</a><a href="#eras">七個時代</a><a href="#links">四條連線</a><a href="#quiz">自我測驗</a><a href="medici-tokugawa.html">專題：梅蒂奇與德川家康</a></nav></header>
 <main>
 <div id="lanes"></div>
 <section class="band ctl"><input type="range" id="yr" min="1300" max="2026" value="1434" aria-label="年份">
@@ -87,14 +88,14 @@ details{border-top:1px solid var(--line)}summary{cursor:pointer;padding:14px 0;f
 <div class="four" id="read"></div>
 <p style="margin:24px 0 8px"><b>值得停下來的年份</b></p><div class="chips" id="pre"></div></section>
 
-<section class="band eu" id="medici"><h2>梅蒂奇：用一家銀行撬動歐洲</h2>
+<section class="band eu" id="medici"><h2><span>梅蒂奇：</span><span>用一家銀行</span><span>撬動歐洲</span></h2>
 <p>十五世紀的梅蒂奇沒有王位，也沒有軍團。他們的影響力是一環扣一環放大的。</p><ol class="steps" id="med"></ol></section>
 
-<section class="band" id="versus"><h2>家族、將軍、皇帝：三種掌權方式</h2>
+<section class="band" id="versus"><h2><span>家族、</span><span>將軍、</span><span>皇帝：</span><span>三種掌權方式</span></h2>
 <p>羅倫佐（1449–1492）與足利義政（1436–1490）幾乎同時在世，兩人都以文化贊助留名，也都留下脆弱的政局。之後德川家康解決了足利家沒能解決的問題。</p>
 <table class="stack"><thead><tr><th>比較</th><th class="tE">梅蒂奇（佛羅倫斯）</th><th class="tJ">足利與德川（日本）</th><th class="tC">明清皇帝（中國）</th></tr></thead><tbody id="vs"></tbody></table></section>
 
-<section id="voc"><div class="band tw" style="padding-bottom:28px"><h2>荷蘭東印度公司來台：一家公司統治三十八年</h2>
+<section id="voc"><div class="band tw" style="padding-bottom:28px"><h2><span>荷蘭東印度公司來台：</span><span>一家公司</span><span>統治三十八年</span></h2>
 <p>1624至1662年，荷蘭東印度公司（VOC）以今天的台南為據點。它原本想要的是對中國貿易，台灣因此成為中國絲綢、日本白銀與東南亞香料之間的轉運站。</p><ol class="steps" id="vs1"></ol></div>
 <div class="pair"><div class="eu"><h3>亞洲貿易網：大員在正中央</h3><p class="sub">虛線表示與大員的商業或競爭關係，並非實際航線。點地名看角色。</p><div id="voc1"></div></div>
 <div class="tw2"><h3>台灣島上：控制的只是一部分</h3><p class="sub">荷蘭人、西班牙人、漢人與原住民各社同時在場。</p><div id="tw1"></div></div></div>
@@ -103,7 +104,7 @@ details{border-top:1px solid var(--line)}summary{cursor:pointer;padding:14px 0;f
 
 <section class="band" id="eras" style="padding-top:0"><h2>七個時代，橫著讀</h2><p>先讀每個時代的一句話，再挑一個面向往下比。</p><div class="chips" id="asp" style="margin:16px 0 28px"></div><div id="el"></div></section>
 
-<section class="band cn" id="links"><h2>四條把東西方綁在一起的線</h2><p>平行不代表無關。這四條線是最快的記憶骨架。</p><div id="ch"></div></section>
+<section class="band cn" id="links"><h2><span>四條把東西方</span><span>綁在一起的線</span></h2><p>平行不代表無關。這四條線是最快的記憶骨架。</p><div id="ch"></div></section>
 
 <section class="band" id="quiz"><h2>先想，再打開</h2><div id="qz" style="margin-top:20px"></div></section>
 <section class="band foot" style="padding-top:0"><h3>延伸閱讀</h3>
