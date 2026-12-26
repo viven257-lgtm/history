@@ -1,16 +1,16 @@
 <!DOCTYPE html>
 <html lang="zh-Hant"><head><meta charset="utf-8">
 <title>東西平行史</title>
-<meta name="claude:search" content="繁體中文互動歷史時間軸，從1300年到今天，並排對照佛羅倫斯、歐美、中國、日本與台灣。拖動年份可看各地同時發生的事，並可依地理、政治、經濟閱讀七個時代，比較梅蒂奇家族與幕府將軍，並以兩張地圖介紹荷蘭東印度公司來台。莫蘭迪灰藍、灰米、灰粉、灰綠色帶版面，附自我測驗。又稱平行世界史、東西方歷史對照表。">
+<meta name="claude:search" content="繁體中文互動歷史時間軸，從1300年到今天，並排對照佛羅倫斯、歐美、中國、日本與台灣。拖動年份可看各地同時發生的事，並可依地理、政治、經濟閱讀七個時代，比較梅蒂奇家族與幕府將軍，並以兩張地圖介紹荷蘭東印度公司來台。大地色與低飽和苔綠的日系人文版面，配四地實景照片，附自我測驗。又稱平行世界史、東西方歷史對照表。">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@500;700&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#e9e6e1,#2a292c);--ink:light-dark(#343338,#ece8e1);--soft:light-dark(#5d5a5e,#bbb5b0);--line:light-dark(#c4beb7,#4d4a4f);--eu:light-dark(#a9b8c0,#485b67);--cn:light-dark(#d2c3a0,#655b43);--jp:light-dark(#cda9a1,#754d48);--tw:light-dark(#b5bda9,#525e4b);--land:light-dark(#f0ede7,#8e8a87);--twT:light-dark(#4b5a40,#c3cfb5);--euT:light-dark(#3f5a69,#afc5d1);--cnT:light-dark(#66552d,#dccb9f);--jpT:light-dark(#84463e,#e3b3a9)}
+:root{color-scheme:light dark;--bg:light-dark(#f4f1e9,#23251f);--ink:light-dark(#33362e,#e9e5d9);--soft:light-dark(#64655a,#b7b4a5);--line:light-dark(#d5cfbf,#474a3f);--moss:light-dark(#56653f,#b7c598);--eu:light-dark(#c5cdcc,#435054);--cn:light-dark(#dfd3b5,#5a5138);--jp:light-dark(#dcc4b2,#644839);--tw:light-dark(#b9c4a5,#4a5639);--land:light-dark(#f6f3ec,#8d8c7f);--twT:light-dark(#495a33,#c2d1a7);--euT:light-dark(#3e555d,#b0c6cc);--cnT:light-dark(#66542b,#dccb98);--jpT:light-dark(#7b4833,#e3b8a1)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:16px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;overflow-x:clip}
-.band{padding:clamp(32px,5vw,64px) max(16px,calc((100vw - 1240px)/2),4vw)}
+.band{padding:clamp(48px,7vw,104px) max(16px,calc((100vw - 1240px)/2),4vw)}
 h1,h2{font-family:"Noto Serif TC","Songti TC",serif;font-weight:900;line-height:1.15;margin:0;text-wrap:balance}
 h1 span,h2 span{display:inline-block}
 h1{font-size:clamp(32px,5vw,50px)}h2{font-size:clamp(27px,3.6vw,38px)}
@@ -32,7 +32,7 @@ nav{display:flex;gap:20px;overflow-x:auto;margin-top:6px}nav a{flex:none;color:i
 .pt::before{content:"";box-sizing:border-box;position:absolute;left:-7px;top:-7px;width:14px;height:14px;border-radius:50%;border:3px solid currentColor;background:currentColor}
 .pt::after{content:"";position:absolute;left:-15px;top:-15px;width:30px;height:30px}
 .pt.o::before{background:var(--land)}
-.pt span{position:absolute;font:700 14px/20px "Noto Sans TC","PingFang TC",sans-serif;white-space:nowrap;color:var(--ink);text-shadow:0 0 3px var(--halo),0 0 3px var(--halo),0 0 5px var(--halo),0 0 5px var(--halo);--halo:light-dark(#f0ede7,#2a292c)}
+.pt span{position:absolute;font:700 14px/20px "Noto Sans TC","PingFang TC",sans-serif;white-space:nowrap;color:var(--ink);text-shadow:0 0 3px var(--halo),0 0 3px var(--halo),0 0 5px var(--halo),0 0 5px var(--halo);--halo:light-dark(#f6f3ec,#23251f)}
 .r span{left:11px;top:-10px}.l span{right:11px;top:-10px}.u span{bottom:9px;left:0;transform:translateX(-50%)}.d span{top:9px;left:0;transform:translateX(-50%)}
 .pt[aria-pressed=true]::before{left:-11px;top:-11px;width:22px;height:22px;box-shadow:0 0 0 3px var(--land)}
 .r[aria-pressed=true] span{left:18px}.l[aria-pressed=true] span{right:18px}.u[aria-pressed=true] span{bottom:15px}.d[aria-pressed=true] span{top:15px}
@@ -54,7 +54,7 @@ nav{display:flex;gap:20px;overflow-x:auto;margin-top:6px}nav a{flex:none;color:i
 button{font-family:inherit;font-size:16px;font-weight:500;min-height:44px;padding:0 14px;border:1.5px solid var(--ink);background:none;color:var(--ink);border-radius:4px;cursor:pointer}
 button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 .now{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 24px;align-items:center;margin:20px 0}
-#big{font:900 clamp(54px,9vw,96px)/1 "Noto Serif TC",serif;font-variant-numeric:tabular-nums}
+#big{font:500 clamp(54px,9vw,96px)/1 "Noto Serif TC",serif;font-variant-numeric:tabular-nums}
 #why{font-size:18px;font-weight:500;line-height:1.55;margin:0}
 .four{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:24px}
 .three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
@@ -62,24 +62,56 @@ button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 .four p{margin:6px 0;font-size:15px;line-height:1.6}.four p.nx{color:var(--soft)}
 .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 32px;margin:28px 0 0;padding:0;list-style:none}
 .steps b{font-size:20px;display:block;line-height:1.35}.steps p{margin:4px 0}
-.steps span{font:900 26px/1.3 "Noto Serif TC",serif}
-.era{border-top:3px solid var(--ink);padding:22px 0 34px}
+.steps span{font:500 26px/1.3 "Noto Serif TC",serif}
+.era{border-top:1px solid var(--ink);padding:22px 0 34px}
 .era header{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:4px 28px;margin-bottom:16px}
 .era header p{margin:0;font-weight:500;font-size:17px}.era header span{font-variant-numeric:tabular-nums;color:var(--soft)}
 dl{margin:4px 0 0}dt{font-size:14px;font-weight:700;margin-top:10px}dd{margin:0;font-size:16px;line-height:1.65}
 [data-f=geo] .pol,[data-f=geo] .eco,[data-f=pol] .geo,[data-f=pol] .eco,[data-f=eco] .geo,[data-f=eco] .pol{display:none}
 table{width:100%;border-collapse:collapse;margin-top:24px;table-layout:fixed}th,td{text-align:start;vertical-align:top;padding:14px 18px 14px 0;border-bottom:1px solid var(--line)}
-th:first-child,td:first-child{width:7.5em;font-weight:700}thead th{border-bottom:3px solid var(--ink)}
+th:first-child,td:first-child{width:7.5em;font-weight:700}thead th{border-bottom:1px solid var(--ink)}
 .chain{border-top:1px solid var(--ink);padding:20px 0}.chain ol{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;list-style:none;margin:10px 0 0;padding:0}.chain li b{display:block}.chain li{font-size:15px;line-height:1.6}
 details{border-top:1px solid var(--line)}summary{cursor:pointer;padding:14px 0;font-weight:700;font-size:17px}details p{margin:0 0 18px}
 .foot{font-size:15px}.foot h3{margin-bottom:6px}
+/* 日系人文：字、留白、照片、克制動態 */
+body{line-height:1.9;letter-spacing:.02em}
+h1,h2{font-weight:500;line-height:1.45;letter-spacing:.05em}
+h1{font-size:clamp(29px,3.7vw,46px)}h2{font-size:clamp(24px,2.9vw,34px)}
+h3{font-family:"Noto Serif TC","Songti TC",serif;font-weight:700;letter-spacing:.03em;line-height:1.55}
+.map,.bars,.g{letter-spacing:0}
+a{color:inherit;text-decoration-color:var(--moss);text-underline-offset:5px}
+nav{gap:26px;scrollbar-width:none}nav a{text-decoration:none;border-bottom:1px solid transparent}nav a:hover{border-color:var(--moss)}
+button.b,.chips button{border:1px solid color-mix(in srgb,var(--ink) 45%,transparent);border-radius:2px;font-weight:400}
+.chips button:hover,button.b:hover{border-color:var(--moss)}
+:focus-visible{outline:2px solid var(--moss);outline-offset:3px}
+figure{margin:0;position:relative;overflow:hidden;background:var(--line)}
+figure img{display:block;width:100%;height:100%;object-fit:cover}
+:root[data-theme=dark] figure img{filter:brightness(.82)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) figure img{filter:brightness(.82)}}
+figcaption{font-size:14px;letter-spacing:.1em}
+.breath{height:clamp(240px,42vw,540px)}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}
+button,.bars i,nav a,.g rect,.g text{transition:background-color .5s ease,color .5s ease,border-color .5s ease,fill .5s ease}
+.hero img{animation:settle 1.8s cubic-bezier(.2,.6,.2,1)}@keyframes settle{from{opacity:.4}}}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,80px);align-items:end;padding-top:clamp(28px,4vw,56px)}
+.hero nav{grid-column:1/-1;margin-top:0}.hero h1 span{display:block}.hero p{margin-top:22px}
+.views{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(6px,1vw,14px);align-items:end}
+.views figure{background:none}.views img{height:clamp(220px,33vw,430px)}
+.views figure:nth-child(even) img{height:clamp(190px,28vw,365px)}
+.views figcaption{padding-top:8px;white-space:nowrap}
+.steps span{color:var(--moss)}#yr::-webkit-slider-runnable-track{height:1px}#yr::-webkit-slider-thumb{width:24px;height:24px;background:var(--moss);box-shadow:0 0 0 1px var(--moss)}#yr::-moz-range-track{height:1px}#yr::-moz-range-thumb{background:var(--moss);box-shadow:0 0 0 1px var(--moss)}
+.bars i.on,.cn .bars i.on,.chips button[aria-pressed=true]{background:var(--moss);color:var(--bg)}
+#cur{width:1px;margin-left:0;box-shadow:none}
+@media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr);gap:24px}.hero h1 span{display:inline-block}}
+@media(max-width:420px){.views figcaption{font-size:13px;letter-spacing:0}}
 @media(max-width:820px){.four{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}.chain ol{grid-template-columns:1fr 1fr}.era header{grid-template-columns:1fr}}
 @media(max-width:700px){.pair{grid-template-columns:1fr}.pair>div{padding-inline:16px!important}.note,.sub{min-height:0}}
 @media(max-width:620px){.three,.steps{grid-template-columns:1fr}.now{grid-template-columns:1fr}.stack,.stack tbody{display:block}.stack thead{display:none}.stack tr{display:block;padding:14px 0;border-bottom:1px solid var(--line)}.stack td{display:block;width:auto!important;border:0;padding:4px 0}.stack td:first-child{font-size:18px}.stack td[data-l]::before{content:attr(data-l);display:block;font-size:14px;font-weight:700;color:var(--soft)}}
 @media(max-width:420px){.four,.chain ol{grid-template-columns:1fr}}
 </style></head><body>
-<header class="band top"><h1><span>同一年，</span><span>佛羅倫斯、</span><span>北京、</span><span>京都</span><span>在做什麼？</span></h1>
-<p>拖動年份，橫著讀七百年：歐美、中國、日本與台灣如何各走各的路，又如何被白銀、槍砲和貿易綁在一起。</p>
+<header class="band top hero"><div><h1><span>同一年，</span><span>佛羅倫斯、</span><span>北京、</span><span>京都</span><span>在做什麼？</span></h1>
+<p>拖動年份，橫著讀七百年：歐美、中國、日本與台灣如何各走各的路，又如何被白銀、槍砲和貿易綁在一起。</p></div>
+<div class="views"><figure><img src="img/florence.jpg" alt="從米開朗基羅廣場遠眺佛羅倫斯主教座堂的圓頂"><figcaption>佛羅倫斯</figcaption></figure><figure><img src="img/beijing.jpg" alt="紫禁城角樓與護城河倒影"><figcaption>北京</figcaption></figure><figure><img src="img/kyoto.jpg" alt="京都西芳寺的苔庭"><figcaption>京都</figcaption></figure><figure><img src="img/tainan.jpg" alt="安平古堡的紅磚階梯"><figcaption>台南</figcaption></figure></div>
 <nav aria-label="章節"><a href="#medici">梅蒂奇</a><a href="#versus">家族與將軍</a><a href="#voc">荷蘭人來台</a><a href="#eras">七個時代</a><a href="#links">四條連線</a><a href="#quiz">自我測驗</a><a href="medici-tokugawa.html">專題：梅蒂奇與德川家康</a></nav></header>
 <main>
 <div id="lanes"></div>
@@ -102,7 +134,8 @@ details{border-top:1px solid var(--line)}summary{cursor:pointer;padding:14px 0;f
 <div class="band"><h2>三十八年留下什麼</h2><div class="three" id="vi" style="margin-top:22px"></div>
 <h3 style="margin-top:32px">和梅蒂奇、德川放在一起看</h3><p>梅蒂奇是家族銀行取得政權，德川是武家政權管制商業，VOC 則是股份公司得到國家授權，可以築城、締約和作戰。三者在日本交會：德川家康於1609年准許荷蘭人在日本通商，幕府後來驅逐葡萄牙人，也讓荷蘭人成為唯一能在日本貿易的歐洲人。</p></div></section>
 
-<section class="band" id="eras" style="padding-top:0"><h2>七個時代，橫著讀</h2><p>先讀每個時代的一句話，再挑一個面向往下比。</p><div class="chips" id="asp" style="margin:16px 0 28px"></div><div id="el"></div></section>
+<figure class="breath"><img src="img/moss.jpg" alt="銀閣寺山坡上的青苔與樹影" loading="lazy"></figure>
+<section class="band" id="eras"><h2>七個時代，橫著讀</h2><p>先讀每個時代的一句話，再挑一個面向往下比。</p><div class="chips" id="asp" style="margin:16px 0 28px"></div><div id="el"></div></section>
 
 <section class="band cn" id="links"><h2><span>四條把東西方</span><span>綁在一起的線</span></h2><p>平行不代表無關。這四條線是最快的記憶骨架。</p><div id="ch"></div></section>
 
@@ -110,7 +143,8 @@ details{border-top:1px solid var(--line)}summary{cursor:pointer;padding:14px 0;f
 <section class="band foot" style="padding-top:0"><h3>延伸閱讀</h3>
 <p>卜正民《維梅爾的帽子》：從一幅畫看十七世紀全球貿易，最適合當第一本。黃仁宇《萬曆十五年》：明代制度為何動彈不得。彭慕蘭《大分流》：歐洲與江南何時、為何拉開差距。</p>
 <h3 style="margin-top:20px">荷治台灣數字的出處</h3><p>1652年死亡約3,000人：<a href="https://www.cambridge.org/core/journals/itinerario/article/abs/pride-and-prejudice-the-role-of-policy-and-perception-creation-in-the-chinese-revolt-of-1652-on-dutch-formosa/95CCCDA4774D80F5A0BECDFB5D4D5FA9">Strydom（2003）</a>；約4,000人：<a href="https://en.wikipedia.org/wiki/Guo_Huaiyi_rebellion">維基百科引 Andrade（2005）</a>。圍城日期與378人病死：<a href="https://www.ostasien-verlag.de/zeitschriften/crossroads/cr/pdf/CR_16_2017_141-160_Cheng.pdf">鄭維中（2017）</a>。澎湖勞工：<a href="https://www.icm.gov.mo/rc/viewer/pdfViewerParts/10075/2982">雷克特倫記述中譯</a>。拉美島人數：<a href="https://www.ianthro.tw/p/104">〈小琉球原住民的消失〉引《熱蘭遮城日誌》</a>。<a href="https://en.wikipedia.org/wiki/Dutch_pacification_campaign_on_Formosa">麻豆</a>與<a href="https://en.wikipedia.org/wiki/Siege_of_Fort_Zeelandia">圍城1,600人之說</a>目前只查到維基百科等二手整理，尚未核對原書。</p>
-<h3 style="margin-top:20px">閱讀提醒</h3><p>色帶是簡化的分期，年代有重疊與爭議，例如戰國時代的起訖便有多種說法。1912 年後的中國列以中國大陸為主；中華民國政府於 1949 年遷往台灣並延續至今，見台灣列。台灣列標示的是主要外來或國家政權；各時期原住民族社會始終存在，十九世紀以前多數政權也未控制全島。地圖海岸線取自 Natural Earth 的現代輪廓，十七世紀的台南沿海原有大片潟湖。死亡率、白銀產量等數字為學界常見估計。</p></section>
+<h3 style="margin-top:20px">閱讀提醒</h3><p>色帶是簡化的分期，年代有重疊與爭議，例如戰國時代的起訖便有多種說法。1912 年後的中國列以中國大陸為主；中華民國政府於 1949 年遷往台灣並延續至今，見台灣列。台灣列標示的是主要外來或國家政權；各時期原住民族社會始終存在，十九世紀以前多數政權也未控制全島。地圖海岸線取自 Natural Earth 的現代輪廓，十七世紀的台南沿海原有大片潟湖。死亡率、白銀產量等數字為學界常見估計。</p>
+<h3 style="margin-top:20px">照片</h3><p>皆為現代景觀，不是歷史影像；取自維基共享資源，經裁切與調色。佛羅倫斯：<a href="https://commons.wikimedia.org/w/index.php?curid=169308680">Anna.Massini</a>（CC BY 4.0）；北京紫禁城角樓：<a href="https://commons.wikimedia.org/w/index.php?curid=81925333">ZhengZhou</a>（CC BY-SA 4.0）；京都西芳寺：<a href="https://commons.wikimedia.org/w/index.php?curid=58273994">Bryan Ledgard</a>（CC BY 2.0）；台南安平古堡：<a href="https://commons.wikimedia.org/w/index.php?curid=18049834">Mk2010</a>（CC BY-SA 3.0）；京都銀閣寺苔庭：<a href="https://commons.wikimedia.org/w/index.php?curid=134214688">Piet Parkiet</a>（CC BY-SA 4.0）。</p></section>
 </main>
 <script>{
 const $=i=>document.getElementById(i),A=1300,Z=2026,pct=y=>(y-A)/(Z-A)*100;
